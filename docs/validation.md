@@ -15,6 +15,8 @@ All gates are open. This repository does not authorize assembly or powered tests
 ## Gate A: static
 Review clearances, handedness, access, line path and intended fixture. No drill connected. Mockup is not protective equipment.
 
+Static model outputs and positive static headroom are not physical peak-tension bounds. See [tension-control.md](tension-control.md) for limitations and required evidence.
+
 ## Gate B: before powered bench testing
 Qualified mechanical review of the complete assembly, rated hardware, limiter and containment; documented test procedure, force/speed limits and emergency isolation. Limits must be derived from actual cable, line, fixture and hardware ratings with margin, not the illustrative calculator.
 

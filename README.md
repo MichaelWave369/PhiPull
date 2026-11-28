@@ -11,6 +11,8 @@ A fixed-radius metal capstan transfers force from a cordless drill through an in
 - [Safety and validation gates](docs/validation.md)
 - [CAD fit study](cad/README.md)
 - [Idealized force model](model/pull_math.py)
+- [Tension control and sensitivity study](docs/tension-control.md)
+- [Static interval model](model/tension_envelope.py)
 
 ## Development
 Python 3.10+ (standard library only): `python -m unittest discover -s tests -v`.
