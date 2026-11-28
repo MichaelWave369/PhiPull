@@ -1,0 +1,107 @@
+{
+  "currency": "USD",
+  "reviewed": "2026-11-27",
+  "status": "research_only",
+  "candidates": [
+    {
+      "id": "limiter",
+      "supplier": "Mach III",
+      "family": "Mechanical Friction Torque Limiter – Through Shaft",
+      "url": "https://www.machiii.com/products/mechanical-friction-torque-limiter/",
+      "price_usd": null,
+      "decision": "unselected",
+      "evidence": "Intermittent overload candidate; supplier must confirm operating duty, torque range, thermal behavior and repeatability. Not continuous tension control."
+    },
+    {
+      "id": "coupling",
+      "supplier": "Ruland",
+      "family": "Rigid shaft couplings",
+      "url": "https://www.ruland.com/rigid-couplings.html",
+      "price_usd": null,
+      "decision": "unselected",
+      "evidence": "Shaft alignment, supported shafts, retention, speed and torque limits unresolved; not a drill adapter."
+    },
+    {
+      "id": "shaft_support",
+      "supplier": "McMaster-Carr",
+      "family": "Shaft bearings and supports",
+      "url": "https://www.mcmaster.com/products/shaft-bearings/",
+      "price_usd": null,
+      "decision": "unselected",
+      "evidence": "Bearing load, speed, shaft fits, reaction and life analysis required."
+    },
+    {
+      "id": "collector",
+      "supplier": "Hannay",
+      "family": "SCR700 spring rewind reel (reference only)",
+      "url": "https://www.hannay.com/en-US/series/scr700/",
+      "price_usd": null,
+      "decision": "unselected",
+      "evidence": "Industrial cord reel reference, not a fit candidate; supplier consultation for constant tension, line compatibility and fault behavior."
+    },
+    {
+      "id": "instrument",
+      "supplier": "Mark-10",
+      "family": "Series 7 M7-50 example",
+      "url": "https://mark-10.com/products/force-gauges/series-7/",
+      "price_usd": 1900,
+      "decision": "unselected",
+      "evidence": "Published US list price; capacity and sampling adequacy not verified for PhiPull. Internal sampling up to 14 kHz distinct from streaming output. Fixture, calibration and bandwidth review required."
+    },
+    {
+      "id": "benchmark",
+      "supplier": "Greenlee",
+      "family": "G1 Versi-Tugger",
+      "url": "https://www.greenlee.com/us/en/g1-versi-tugger",
+      "price_usd": null,
+      "decision": "reference_only",
+      "evidence": "Commercial drill-powered benchmark, tapered capstan and line removal; not a low-tension data-cable rating or component."
+    }
+  ],
+  "planning_allowances": [
+    {
+      "id": "drive",
+      "low": 25,
+      "high": 80
+    },
+    {
+      "id": "limiter",
+      "low": 75,
+      "high": 250
+    },
+    {
+      "id": "capstan",
+      "low": 40,
+      "high": 150
+    },
+    {
+      "id": "collection",
+      "low": 35,
+      "high": 120
+    },
+    {
+      "id": "shafts_bearings",
+      "low": 35,
+      "high": 100
+    },
+    {
+      "id": "frame_guard",
+      "low": 80,
+      "high": 250
+    },
+    {
+      "id": "guides_fasteners",
+      "low": 25,
+      "high": 75
+    }
+  ],
+  "excluded": [
+    "drill",
+    "tax and shipping",
+    "custom engineering and fabrication labor",
+    "lab instrumentation and fixture",
+    "calibration and certification",
+    "contingency"
+  ],
+  "notes": "Planning allowances are invented budget assumptions, not supplier quotations, approved BOM, or caps on actual expenditure."
+}
