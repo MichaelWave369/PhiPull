@@ -11,6 +11,22 @@ class FitStudyTests(unittest.TestCase):
         result = validate(self.data)
         self.assertGreaterEqual(result["radial_gap_mm"], self.data["layout_clearance"])
 
+    def test_base_width_exact_boundary(self):
+        collector = self.data["collector"]
+        minimum = 2 * (abs(collector["y"]) + collector["diameter"] / 2
+                       + self.data["layout_clearance"])
+        self.assertEqual(minimum, 192)
+        self.data["base"]["width"] = minimum
+        validate(self.data)
+        self.data["base"]["width"] = minimum - 0.01
+        with self.assertRaisesRegex(ValueError, "radial envelope"):
+            validate(self.data)
+
+    def test_previous_190mm_base_rejected(self):
+        self.data["base"]["width"] = 190
+        with self.assertRaisesRegex(ValueError, "radial envelope"):
+            validate(self.data)
+
     def test_generated_file_in_sync(self):
         self.assertEqual(render_parameters(self.data), SCAD.read_text())
 
