@@ -14,9 +14,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
+      - run: python -m model.fit_layout && git diff --exit-code -- cad/fit_parameters.scad
   cad:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y openscad
       - run: openscad -o /tmp/layout.csg cad/layout.scad && test -s /tmp/layout.csg
+      - run: openscad -o /tmp/fit.csg cad/fit_study.scad && test -s /tmp/fit.csg
+      - run: openscad -D 'exploded=true' -o /tmp/exploded.csg cad/fit_study.scad && test -s /tmp/exploded.csg

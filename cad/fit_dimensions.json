@@ -1,0 +1,22 @@
+{
+  "base": {
+    "length": 220,
+    "width": 200,
+    "thickness": 8
+  },
+  "capstan": {
+    "x": -10,
+    "y": -45,
+    "z": 48,
+    "diameter": 60,
+    "width": 34
+  },
+  "collector": {
+    "x": 10,
+    "y": 45,
+    "z": 65,
+    "diameter": 90,
+    "width": 40
+  },
+  "layout_clearance": 6
+}
